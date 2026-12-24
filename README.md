@@ -24,3 +24,6 @@ Ran Lynis 3.1.6 against an Ubuntu Server 26.04 LTS VM (ARM64, running on UTM on 
 - Single VM, one tool (Lynis), no authenticated scan.
 - Lynis checks configuration, not whether controls are working under attack.
 - The VM isn't production, so changes were made without business impact review.
+
+## Authorship note
+The results, fixes, and writeup are James's work, run on his own VM. `scripts/run_audit.sh` is a starter wrapper that was written by Claude (the AI assistant).
