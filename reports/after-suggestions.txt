@@ -1,0 +1,9 @@
+Lynis re-run after fixes, Ubuntu Server 26.04 LTS VM, December 24, 2026 (00:12 UTC run).
+Hardening index after fixes: 63 (baseline was 59).
+Hostnames and IP addresses removed.
+
+Check: grep for each finding in the suggestion list.
+ACCT-9628 (auditd)            : not listed (resolved)
+FINT-4350 (file integrity)    : not listed (resolved)
+BANN-7126 / BANN-7130 (banner): not listed (resolved after adding "Legal notice:" for the fifth keyword)
+DEB-0880 (fail2ban)           : not listed (resolved)
