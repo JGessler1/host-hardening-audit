@@ -1,0 +1,9 @@
+Lynis baseline suggestions, first run on Ubuntu Server 26.04 LTS VM, December 23, 2026.
+Hardening index before fixes: 59. After fixes: 63.
+Hostnames and IP addresses removed.
+
+suggestion[]=ACCT-9628|Enable auditd to collect audit information|-|-
+suggestion[]=FINT-4350|Install a file integrity tool to monitor changes to critical and sensitive files|-|-
+suggestion[]=BANN-7126|Add a legal banner to /etc/issue, to warn unauthorized users|-|-
+suggestion[]=BANN-7130|Add legal banner to /etc/issue.net, to warn unauthorized users|-|-
+suggestion[]=DEB-0880|Install fail2ban to automatically ban hosts that commit multiple authentication errors.|-|-
